@@ -1,0 +1,4 @@
+# Only the clients for the providers you use are needed.
+anthropic>=2.25      # Claude (claude-haiku-5-5)
+groq                 # Groq (openai/gpt-oss-120b)
+google-genai>=3.12   # Gemini (optional)

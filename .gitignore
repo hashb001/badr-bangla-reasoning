@@ -1,0 +1,15 @@
+# Allowlist: this folder also holds papers, drafts and old scripts (two of which contain
+# an API key), so ignore everything at the top level and add back only project files.
+/*
+!/.gitignore
+!/README.md
+!/RUNNING.md
+!/requirements.txt
+!/badr_run.py
+!/badr_grade.py
+!/badr_fewshot.py
+!/dataset_v2/
+
+__pycache__/
+*.pyc
+.env
