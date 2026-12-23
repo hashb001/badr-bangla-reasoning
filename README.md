@@ -1,4 +1,4 @@
-# BADR v2: the real cost of token-efficient reasoning in Bangla
+# BADR: the real cost of token-efficient reasoning in Bangla
 
 Directed Research (498R), Department of Electrical and Computer Engineering, North South University.
 
